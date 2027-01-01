@@ -1,6 +1,6 @@
-# Kael Patches
+# KYVEM Patches
 
-Universal patches for Morphe, for Kael's apps.
+Universal patches for Morphe, for KYVEM apps.
 
 ## Includes
 
@@ -14,10 +14,10 @@ Universal patches for Morphe, for Kael's apps.
 Source for Morphe Manager:
 
 ```
-https://raw.githubusercontent.com/KaelY22/kael-patches/main/patches-bundle.json
+https://raw.githubusercontent.com/KaelY22/kyvem-patches/main/patches-bundle.json
 ```
 
-Direct bundle: [patches-1.1.0.mpp](https://github.com/KaelY22/kael-patches/releases/download/1.1.0/patches-1.1.0.mpp)
+Direct bundle: [patches-1.1.0.mpp](https://github.com/KaelY22/kyvem-patches/releases/download/1.1.0/patches-1.1.0.mpp)
 
 ## Build
 

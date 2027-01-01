@@ -2,10 +2,10 @@ group = "io.github.kael22"
 
 patches {
     about {
-        name = "Kael Patches"
-        description = "Universal patches for Kael's apps"
-        source = "https://github.com/KaelY22/kael-patches"
-        author = "Kael"
+        name = "KYVEM Patches"
+        description = "Universal patches for KYVEM apps"
+        source = "https://github.com/KaelY22/kyvem-patches"
+        author = "KYVEM"
         contact = ""
         website = ""
         license = "GPLv3"

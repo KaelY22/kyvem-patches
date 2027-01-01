@@ -1,4 +1,4 @@
-# kael-patches
+# kyvem-patches
 
 Morphe universal patch bundle for Kael's apps (companion source for morphe-auto). Kotlin + Gradle, `app.morphe.patches` plugin 2.1.2, GPLv3.
 
@@ -18,7 +18,7 @@ GITHUB_ACTOR=KaelY22 GITHUB_TOKEN=$(gh auth token) ./gradlew :patches:build --co
 cp patches/build/libs/patches-<ver>.mpp .
 # bump gradle.properties version + patches-bundle.json + README
 git add -A && git commit && git push
-gh release create <ver> patches-<ver>.mpp --title "Kael Patches <ver>" --notes "..."
+gh release create <ver> patches-<ver>.mpp --title "KYVEM Patches <ver>" --notes "..."
 ```
 
 - The `GITHUB_TOKEN` env is needed by Gradle to read `maven.pkg.github.com/MorpheApp/registry` (needs `write:packages`/`read:packages`; `gh auth token` works).
@@ -37,4 +37,4 @@ gh release create <ver> patches-<ver>.mpp --title "Kael Patches <ver>" --notes "
 ## How morphe-auto consumes it
 
 - `morphe_engine/patch.py` passes `-p <source>` per bundle; Morphe caches by version (`~/.local/share/morphe-auto/morphe-data/patches/json-raw.githubusercontent.com-090d47dcab55/v<ver>__patches-<ver>.mpp`), so a new `patches-bundle.json` version auto-downloads. No config change needed in morphe-auto for a new bundle version.
-- morphe-auto `auto` mode only enables `Rename App` from Kael Patches; the new patches must be selected per app (selective mode/GUI) or in config.
+- morphe-auto `auto` mode only enables `Rename App` from KYVEM Patches; the new patches must be selected per app (selective mode/GUI) or in config.
